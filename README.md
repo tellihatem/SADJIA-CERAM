@@ -60,7 +60,7 @@ A premium digital showroom for **SADJIA CERAM**, specializing in luxury ceramic 
 
 ## 📄 License
 
-This project is under a **Restricted License** by SADJIA CERAM. Commercial and business use is strictly prohibited. See the [LICENSE](LICENSE) file for the full terms.
+This project is under a **Restricted License** by THODZ Solutions. Commercial and business use is strictly prohibited. See the [LICENSE](LICENSE) file for the full terms.
 
 ---
 
