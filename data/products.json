@@ -1,0 +1,272 @@
+{
+  "categories": [
+    {
+      "id": "floor",
+      "name": "Carrelage de Sol",
+      "description": "Découvrez notre collection de carrelages de sol premium",
+      "image": "assets/images/categories/floor-tiles.jpg"
+    },
+    {
+      "id": "wall",
+      "name": "Carrelage Mural",
+      "description": "Transformez vos murs avec nos carrelages élégants",
+      "image": "assets/images/categories/wall-tiles.jpg"
+    }
+  ],
+  "dimensions": [
+    {
+      "id": "30x30",
+      "label": "30×30 cm",
+      "category": [
+        "floor",
+        "wall"
+      ]
+    },
+    {
+      "id": "60x60",
+      "label": "60×60 cm",
+      "category": [
+        "floor",
+        "wall"
+      ]
+    },
+    {
+      "id": "30x60",
+      "label": "30×60 cm",
+      "category": [
+        "floor",
+        "wall"
+      ]
+    },
+    {
+      "id": "80x80",
+      "label": "80×80 cm",
+      "category": [
+        "floor"
+      ]
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-001",
+      "name": "Marbre Carrara",
+      "category": "floor",
+      "dimensions": [
+        "60x60",
+        "80x80"
+      ],
+      "pricePerM2": 45.00,
+      "image": "assets/images/products/marble-carrara.jpg",
+      "gallery": [
+        "assets/images/products/marble-carrara.jpg"
+      ],
+      "description": "Carrelage effet marbre blanc veiné gris, finition polie pour un rendu luxueux.",
+      "featured": true
+    },
+    {
+      "id": "prod-002",
+      "name": "Pierre Naturelle Gris",
+      "category": "floor",
+      "dimensions": [
+        "60x60",
+        "30x60"
+      ],
+      "pricePerM2": 38.50,
+      "image": "assets/images/products/natural-stone-grey.jpg",
+      "gallery": [
+        "assets/images/products/natural-stone-grey.jpg"
+      ],
+      "description": "Carrelage effet pierre naturelle, parfait pour les espaces contemporains.",
+      "featured": true
+    },
+    {
+      "id": "prod-003",
+      "name": "Béton Ciré Anthracite",
+      "category": "floor",
+      "dimensions": [
+        "60x60",
+        "80x80"
+      ],
+      "pricePerM2": 42.00,
+      "image": "assets/images/products/concrete-anthracite.png",
+      "gallery": [
+        "assets/images/products/concrete-anthracite.png"
+      ],
+      "description": "Carrelage effet béton ciré pour un style industriel raffiné.",
+      "featured": false
+    },
+    {
+      "id": "prod-004",
+      "name": "Travertin Beige",
+      "category": "floor",
+      "dimensions": [
+        "30x30",
+        "60x60"
+      ],
+      "pricePerM2": 52.00,
+      "image": "assets/images/products/natural-stone-grey.jpg",
+      "gallery": [
+        "assets/images/products/natural-stone-grey.jpg"
+      ],
+      "description": "Carrelage effet travertin chaleureux aux tons naturels.",
+      "featured": true
+    },
+    {
+      "id": "prod-005",
+      "name": "Ardoise Noire",
+      "category": "floor",
+      "dimensions": [
+        "30x60",
+        "60x60"
+      ],
+      "pricePerM2": 48.00,
+      "image": "assets/images/products/concrete-anthracite.png",
+      "gallery": [
+        "assets/images/products/concrete-anthracite.png"
+      ],
+      "description": "Carrelage effet ardoise pour une ambiance contemporaine et élégante.",
+      "featured": false
+    },
+    {
+      "id": "prod-006",
+      "name": "Mosaïque Blanche",
+      "category": "wall",
+      "dimensions": [
+        "30x30"
+      ],
+      "pricePerM2": 35.00,
+      "image": "assets/images/products/marble-carrara.jpg",
+      "gallery": [
+        "assets/images/products/marble-carrara.jpg"
+      ],
+      "description": "Mosaïque murale blanche pour salles de bains modernes.",
+      "featured": true
+    },
+    {
+      "id": "prod-007",
+      "name": "Zellige Terracotta",
+      "category": "wall",
+      "dimensions": [
+        "30x30",
+        "30x60"
+      ],
+      "pricePerM2": 65.00,
+      "image": "assets/images/products/zellige-terracotta.jpg",
+      "gallery": [
+        "assets/images/products/zellige-terracotta.jpg"
+      ],
+      "description": "Carrelage artisanal marocain aux reflets irisés.",
+      "featured": true
+    },
+    {
+      "id": "prod-008",
+      "name": "Métro Blanc Brillant",
+      "category": "wall",
+      "dimensions": [
+        "30x60"
+      ],
+      "pricePerM2": 28.00,
+      "image": "assets/images/products/zellige-terracotta.jpg",
+      "gallery": [
+        "assets/images/products/zellige-terracotta.jpg"
+      ],
+      "description": "Carrelage métro classique au fini brillant intemporel.",
+      "featured": false
+    },
+    {
+      "id": "prod-009",
+      "name": "Terrazzo Vénitien",
+      "category": "floor",
+      "dimensions": [
+        "60x60",
+        "80x80"
+      ],
+      "pricePerM2": 58.00,
+      "image": "assets/images/products/natural-stone-grey.jpg",
+      "gallery": [
+        "assets/images/products/natural-stone-grey.jpg"
+      ],
+      "description": "Terrazzo élégant avec éclats de marbre, idéal pour un sol prestigieux.",
+      "featured": false
+    },
+    {
+      "id": "prod-010",
+      "name": "Bois Céramique Chêne",
+      "category": "floor",
+      "dimensions": [
+        "30x60",
+        "60x60"
+      ],
+      "pricePerM2": 49.00,
+      "image": "assets/images/products/natural-stone-grey.jpg",
+      "gallery": [
+        "assets/images/products/natural-stone-grey.jpg"
+      ],
+      "description": "Carrelage effet parquet chêne, alliant chaleur du bois et résistance céramique.",
+      "featured": false
+    },
+    {
+      "id": "prod-011",
+      "name": "Carreaux de Ciment",
+      "category": "floor",
+      "dimensions": [
+        "30x30"
+      ],
+      "pricePerM2": 62.00,
+      "image": "assets/images/products/zellige-terracotta.jpg",
+      "gallery": [
+        "assets/images/products/zellige-terracotta.jpg"
+      ],
+      "description": "Motifs géométriques traditionnels pour un style vintage authentique.",
+      "featured": false
+    },
+    {
+      "id": "prod-012",
+      "name": "Marbre Noir Impérial",
+      "category": "floor",
+      "dimensions": [
+        "60x60",
+        "80x80"
+      ],
+      "pricePerM2": 72.00,
+      "image": "assets/images/products/concrete-anthracite.png",
+      "gallery": [
+        "assets/images/products/concrete-anthracite.png"
+      ],
+      "description": "Marbre noir profond avec veines dorées pour une élégance absolue.",
+      "featured": false
+    },
+    {
+      "id": "prod-013",
+      "name": "Grès Cérame Rustique",
+      "category": "floor",
+      "dimensions": [
+        "30x30",
+        "60x60"
+      ],
+      "pricePerM2": 36.00,
+      "image": "assets/images/products/natural-stone-grey.jpg",
+      "gallery": [
+        "assets/images/products/natural-stone-grey.jpg"
+      ],
+      "description": "Aspect pierre brute pour une ambiance chaleureuse et naturelle.",
+      "featured": false
+    },
+    {
+      "id": "prod-014",
+      "name": "Calacatta Gold",
+      "category": "wall",
+      "dimensions": [
+        "30x60",
+        "60x60"
+      ],
+      "pricePerM2": 85.00,
+      "image": "assets/images/products/marble-carrara.jpg",
+      "gallery": [
+        "assets/images/products/marble-carrara.jpg"
+      ],
+      "description": "Marbre d'exception aux veines dorées pour des murs prestigieux.",
+      "featured": false
+    }
+  ]
+}

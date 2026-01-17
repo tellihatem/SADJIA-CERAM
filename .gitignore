@@ -1,0 +1,8 @@
+# IDE and editor files
+.agent/
+
+# Markdown files in root
+*.md
+
+# Keep this file from being ignored
+!README.md
