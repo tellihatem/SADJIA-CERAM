@@ -1,8 +1,8 @@
 # SADJIA CERAM - Digital Showroom
 
-![Luxury Tiles Display](https://images.unsplash.com/photo-1615529328331-f8917597711f?q=80&w=1200&auto=format&fit=crop)
-
 A premium digital showroom for **SADJIA CERAM**, specializing in luxury ceramic floor and wall tiles. This platform allows customers to browse collections, calculate project estimations in real-time, and contact the showroom directly.
+
+---
 
 ## ✨ Key Features
 
@@ -20,6 +20,53 @@ A premium digital showroom for **SADJIA CERAM**, specializing in luxury ceramic 
 -   **Physical Location**: Integrated Google Maps showing the official showroom in Es Senia, Oran.
 -   **Responsive Design**: Optimized for mobile, tablet, and desktop viewing.
 
+---
+
+## 🖼️ Screenshots
+
+<table>
+<tr>
+  <!-- Home image spans 3 rows -->
+  <td align="center" valign="top" rowspan="2">
+    <h5>Home</h5>
+    <img src="/assets/screenshots/Home.png" width="700">
+  </td>
+  <td align="center" valign="top">
+    <h5>Product Details</h5>
+    <img src="/assets/screenshots/Details.png" width="700">
+  </td>
+</tr>
+<tr>
+  <td align="center" valign="top">
+    <h5>Cart</h5>
+    <img src="/assets/screenshots/Cart.png" width="700">
+  </td>
+</tr>
+<tr>
+  <td align="center" valign="top" colspan="2">
+    <h5>Filter</h5>
+    <img src="/assets/screenshots/Filter.png" width="700">
+  </td>
+</tr>
+</table>
+
+<h4 align="center">🛠️ Admin Screens</h4>
+<table>
+<tr>
+<td align="center" valign="top">
+<h5>Add Product</h5>
+<img src="/assets/screenshots/Add.PNG" width="700">
+</td>
+<td align="center" valign="top">
+<h5>Dashboard</h5>
+<img src="/assets/screenshots/Dashboard.PNG" width="700">
+</td>
+</tr>
+</table>
+
+
+---
+
 ## 🛠️ Technology Stack
 
 -   **Frontend**: Vanilla HTML5, CSS3 (Modern Flex/Grid), JavaScript (ES6+).
@@ -27,6 +74,8 @@ A premium digital showroom for **SADJIA CERAM**, specializing in luxury ceramic 
 -   **Animations**: CSS `@keyframes` and `Intersection Observer API` for performant scroll-triggered effects.
 -   **APIs**: Google Maps Embed API.
 -   **Formatters**: `Intl.NumberFormat` for localized Algerian currency.
+
+---
 
 ## 📂 Project Structure
 
@@ -44,6 +93,8 @@ A premium digital showroom for **SADJIA CERAM**, specializing in luxury ceramic 
 └── data/                    # JSON-based product storage
 ```
 
+---
+
 ## 🚀 Getting Started
 
 1.  **Clone the repository**:
@@ -57,6 +108,8 @@ A premium digital showroom for **SADJIA CERAM**, specializing in luxury ceramic 
     ```
 3.  **Access Admin**:
     Navigate to `/admin/login.html` to manage the showroom inventory.
+
+---
 
 ## 📄 License
 
